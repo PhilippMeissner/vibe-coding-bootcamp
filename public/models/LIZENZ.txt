@@ -1,0 +1,5 @@
+Die 3D-Modelle in diesem Ordner stammen von Kenney (www.kenney.nl):
+- Furniture Kit: https://kenney.nl/assets/furniture-kit
+- Mini Arcade: https://kenney.nl/assets/mini-arcade
+
+Lizenz: Creative Commons Zero (CC0), http://creativecommons.org/publicdomain/zero/1.0/
