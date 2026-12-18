@@ -12,6 +12,12 @@ body {
   padding: 0;
   background: #FFFFFF;
   color: var(--color-dark);
+  transition: background-color 0.4s ease;
+}
+
+/* Hellgrau/Beige – per Button umschaltbar */
+body.bg-beige {
+  background: #F3EFE7;
 }
 
 /* ── Shimmer-Effekt für das Motto ── */
@@ -51,4 +57,33 @@ body {
   height: 4px;
   background: var(--color-accent);
   border-radius: 2px;
+}
+
+/* ── Emoji-Regen ── */
+
+.emoji-rain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 50;
+}
+
+.emoji-drop {
+  position: absolute;
+  top: 0;
+  transform: translateY(-10vh) rotate(calc(var(--emoji-rotate) * -1));
+  animation-name: emoji-fall;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+  will-change: transform;
+}
+
+@keyframes emoji-fall {
+  from {
+    transform: translateY(-10vh) rotate(calc(var(--emoji-rotate) * -1));
+  }
+  to {
+    transform: translateY(110vh) rotate(var(--emoji-rotate));
+  }
 }
